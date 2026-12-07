@@ -139,3 +139,7 @@ and turning corrections into rules.
 
 Not legal or financial advice. The city guides summarize tenant rules as of
 their *Last verified* date. Laws change, so check the linked official sources.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
